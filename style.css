@@ -1,0 +1,11 @@
+#div_perguntas, #div_quiz, #div_final {
+    display: none;
+}
+
+.pacertos {
+    color: greenyellow;
+}
+
+.perros {
+    color: red;
+}

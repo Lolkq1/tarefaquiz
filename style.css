@@ -5,6 +5,7 @@ body {
 }
 
 #div_perguntas, #div_quiz, #div_final {
+    overflow: scroll;
     display: none;
 }
 

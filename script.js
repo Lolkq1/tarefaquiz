@@ -16,7 +16,7 @@ const question = document.querySelector("#question")
 const pacertos = document.querySelector("#pacertos")
 const perros = document.querySelector("#perros")
 let perguntascount = 0
-let recount = 0
+let recount = 1
 let nquestoes = 2
 function switchDivs(div1, div2) {
     div1.style.display = 'none';
@@ -114,19 +114,14 @@ function final() {
 //recount conta em q questao vc ta
 // question é o campo q ta a resposta
 btn3.addEventListener('click', () => {
+    r.push(question.value)
     if (recount <= p.length-1) {
-        console.log(p[recount])
-        r.push(question.value)
-        question.value = ''
         q.textContent = p[recount].pergunta
-        console.log('1',recount)
-        console.log(p.length)
         recount++
-        console.log('2:',recount)
-        if (recount > p.length-1) {
-            final()
-        }
     } else {
         final()
     }
+    // else {
+    //     final()
+    // }
 })

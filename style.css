@@ -1,11 +1,85 @@
+body {
+    min-width: 100vh;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
 #div_perguntas, #div_quiz, #div_final {
     display: none;
 }
 
-.pacertos {
-    color: greenyellow;
+#div_final {
+    overflow: scroll;
 }
 
-.perros {
+p,h1 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p:hover, h1:hover {
+    text-shadow: 0 0 5px white;
+}
+
+div {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 400px;
+    height: 420px;
+    border: black 2px solid;
+    border-radius: 5px;
+    box-shadow: 0 0 5px;
+    transform: translate(-50%, -50%);
+}
+
+label {
+    font-size: 19px;
+}
+input {
+    font-size: 17px;
+    border-radius: 5px;
+    width: 70%;
+    height: 30px;
+}
+
+label, input, button, h1, p {
+    display: block;
+    position: relative;
+    left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 5px 5px;
+    cursor: pointer;
+    color: white;
+    font-size: 17px;
+    border-radius: 5px;
+    background-color: rgb(57, 117, 247);
+}
+
+button:hover {
+    transition: 0.25s;
+    background-color: rgb(45, 157, 255);
+}
+
+#pacertos {
+    color: rgb(47, 255, 47);
+}
+
+#perros {
     color: red;
+}
+
+#bg_img {
+    position: absolute;
+    filter: blur(4px);
+    min-width: 100%;
+    min-height: 100%;
+    margin: 0 0 auto;
+    overflow: hidden;
+    left: 0;
+    top: 0;
 }

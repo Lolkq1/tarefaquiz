@@ -8,15 +8,19 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <img src="https://pbs.twimg.com/media/G6KQFjrXsAAmbFN?format=jpg&name=small" id="bg_img">
     <div id="div_tema">
+        <h1>configuraçao quiz!</h1>
         <label for="tema">tema:</label>
         <input name="tema" id="tema" type="text" required>
+        <label for="qtd">quantidade de questoes</label>
+        <input type="number" name="qtd" id="qtd" min="1">
         <button id="btn1">enviar</button>
     </div>
     <div id="div_perguntas">
-        <label for="perguntas">escreva as 5 perguntas!</label>
+        <label for="perguntas">escreva as perguntas!</label>
         <input name="perguntas" id="perguntas" type="text">
-        <label for="respostas">escreva as respectivas respostas para as 5 perguntas</label>
+        <label for="respostas">escreva as respectivas respostas para as perguntas</label>
         <input type="text" name="respostas" id="respostas">
         <button id="btn2">enviar</button>
     </div>
